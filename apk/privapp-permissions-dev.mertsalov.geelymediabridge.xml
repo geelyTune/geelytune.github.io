@@ -17,9 +17,8 @@
         <permission name="ecarx.oem.permission.OPENAPI_MEDIACENTER_PERMISSION"/>
         <!-- Читать чужие медиасессии (Spotify, Я.Музыка). -->
         <permission name="android.permission.MEDIA_CONTENT_CONTROL"/>
-        <!-- Сессии и медиацентр — в профиле водителя (user 10). -->
+        <!-- Определить активного пользователя и найти профиль медиацентра. -->
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
-        <permission name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
         <!-- Жив ли Навигатор — список чужих процессов (T-7, NaviProxy). -->
         <permission name="android.permission.REAL_GET_TASKS"/>
         <!-- Обновления GeelyTune и самого GMB без экрана подтверждения (F-36, Installer). -->
@@ -28,5 +27,6 @@
         <permission name="com.yandex.navigator.automotive.ACCESS_NAVI_DATA"/>
         <!-- Громкость автомобильных групп: «Наружный динамик» GeelyTune (F-207, CarVolume). -->
         <permission name="android.car.permission.CAR_CONTROL_AUDIO_VOLUME"/>
+        <permission name="android.car.permission.CAR_VENDOR_EXTENSION"/>
     </privapp-permissions>
 </permissions>
