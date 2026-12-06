@@ -16,6 +16,13 @@ done
 
 die() { echo "ОШИБКА: $*"; exit 1; }
 
+# B-291: 260551 отклоняет APK панели после перезагрузки даже при app_verify=false.
+if [ "$MODE" = install ] && [ "$(getprop ro.product.device)" = antora1000_p145_eu ] &&
+    [ "$(getprop ro.build.version.incremental)" = 260551 ]; then
+    echo "ОШИБКА: Parrot на прошивке 260551 отклоняет плагин нижней панели при загрузке"
+    exit 2
+fi
+
 # Второй установщик рядом с первым портит его копию заводского плагина и
 # монтирование нижнего слоя — до ловушки уборки (она снесла бы чужой kit).
 LOCK=/data/local/tmp/gt-bar.lock
